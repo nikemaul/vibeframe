@@ -64,7 +64,7 @@
     "@types/node": "^20.11.0",
     "@vibeframe/cli": "workspace:*",
     "@vibeframe/core": "workspace:*",
-    "esbuild": "^0.27.3",
+    "esbuild": "^0.28.1",
     "tsx": "^4.21.0",
     "typescript": "^5.3.3",
     "vitest": "^1.2.2"
